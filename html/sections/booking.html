@@ -1,0 +1,67 @@
+<section class="booking" id="booking">
+  <div class="booking__wrapper panel-glass reveal" data-reveal>
+    <div class="booking__intro">
+      <span class="section-label">Reserve Your Session</span>
+      <h2 class="section-title">Book Your<br /><em>Experience</em></h2>
+      <p>Select your session type, preferred date, and we'll craft a bespoke shooting plan tailored to your vision.</p>
+    </div>
+    <form class="booking__form" id="bookingForm" novalidate>
+      <div class="form-group">
+        <label for="sessionType">Session Type</label>
+        <div class="session-selector" id="sessionSelector">
+          <button type="button" class="session-option active" data-session="portrait">Portrait</button>
+          <button type="button" class="session-option" data-session="fashion">Fashion</button>
+          <button type="button" class="session-option" data-session="branding">Branding</button>
+          <button type="button" class="session-option" data-session="editorial">Editorial</button>
+        </div>
+        <input type="hidden" name="session" id="sessionInput" value="portrait" />
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="bookingDate">Preferred Date</label>
+          <input type="date" id="bookingDate" name="date" required />
+        </div>
+        <div class="form-group">
+          <label for="bookingTime">Preferred Time</label>
+          <select id="bookingTime" name="time" required>
+            <option value="">Select time</option>
+            <option value="09:00">09:00 AM</option>
+            <option value="11:00">11:00 AM</option>
+            <option value="13:00">01:00 PM</option>
+            <option value="15:00">03:00 PM</option>
+            <option value="17:00">05:00 PM</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="clientName">Full Name</label>
+          <input type="text" id="clientName" name="name" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label for="clientEmail">Email</label>
+          <input type="email" id="clientEmail" name="email" placeholder="you@email.com" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="clientMessage">Tell us about your vision</label>
+        <textarea id="clientMessage" name="message" rows="4" placeholder="Share mood references, goals, or special requests..."></textarea>
+      </div>
+      <button type="submit" class="btn btn--submit" id="submitBtn">
+        <span class="btn__text">Confirm Booking</span>
+        <span class="btn__loader"></span>
+        <span class="btn__success">✓ Request Sent</span>
+      </button>
+    </form>
+  </div>
+  <div class="booking-confirmation" id="bookingConfirmation" aria-hidden="true">
+    <div class="booking-confirmation__backdrop"></div>
+    <div class="booking-confirmation__content">
+      <div class="booking-confirmation__ring"></div>
+      <div class="booking-confirmation__icon">✓</div>
+      <h3>You're on the list</h3>
+      <p>Thank you for choosing VELORA Creative. We'll reach out within 24 hours to confirm your session details.</p>
+      <button type="button" class="btn btn--glass" id="confirmationClose">Continue Exploring</button>
+    </div>
+  </div>
+</section>

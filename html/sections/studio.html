@@ -1,0 +1,62 @@
+<section class="studio" id="studio">
+  <div class="section-header section-header--center">
+    <span class="section-label reveal" data-reveal>Immersive Space</span>
+    <h2 class="section-title reveal" data-reveal>360° Studio<br /><em>Experience</em></h2>
+    <p class="section-desc reveal" data-reveal>
+      Drag to explore our creative sanctuary — cyclorama walls, tungsten warmth, and layered depth designed for cinematic capture.
+    </p>
+  </div>
+  <div class="studio__viewport reveal" data-reveal>
+    <div class="studio__hint">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 12h8M4 8l4 4-4 4M20 8l-4 4 4 4"/></svg>
+      <span>Drag to explore</span>
+    </div>
+    <div class="studio__panorama" id="studioPanorama">
+      <div class="studio__track" id="studioTrack">
+        <div class="studio__layer studio__layer--back">
+          <div class="studio__zone studio__zone--cyclorama">
+            <span class="studio__zone-label">Cyclorama Wall</span>
+          </div>
+        </div>
+        <div class="studio__layer studio__layer--mid">
+          <div class="studio__equipment">
+            <div class="studio__light studio__light--key"></div>
+            <div class="studio__light studio__light--fill"></div>
+            <div class="studio__reflector"></div>
+          </div>
+          <div class="studio__furniture">
+            <div class="studio__chair"></div>
+            <div class="studio__table"></div>
+          </div>
+        </div>
+        <div class="studio__layer studio__layer--front">
+          <div class="studio__zone studio__zone--lounge">
+            <span class="studio__zone-label">Client Lounge</span>
+          </div>
+          <div class="studio__zone studio__zone--wardrobe">
+            <span class="studio__zone-label">Wardrobe & Styling</span>
+          </div>
+          <div class="studio__zone studio__zone--set">
+            <span class="studio__zone-label">Main Set Area</span>
+          </div>
+          <div class="studio__zone studio__zone--darkroom">
+            <span class="studio__zone-label">Review Lounge</span>
+          </div>
+        </div>
+        <div class="studio__panorama-bg">
+          <img src="https://images.unsplash.com/photo-1598440947619-9a024b556a43?w=2400&q=80" alt="Photography studio interior panorama" draggable="false" />
+        </div>
+        <div class="studio__hotspots" id="studioHotspots">
+          <button type="button" class="studio__hotspot" data-info="Professional Profoto lighting rig with modifiers" style="left: 22%; top: 45%;">01</button>
+          <button type="button" class="studio__hotspot" data-info="12ft seamless cyclorama — infinite backdrop capability" style="left: 38%; top: 30%;">02</button>
+          <button type="button" class="studio__hotspot" data-info="Private styling suite with full wardrobe rail" style="left: 58%; top: 55%;">03</button>
+          <button type="button" class="studio__hotspot" data-info="4K tethered capture station with live client review" style="left: 75%; top: 40%;">04</button>
+        </div>
+      </div>
+    </div>
+    <div class="studio__progress">
+      <div class="studio__progress-bar" id="studioProgress"></div>
+    </div>
+    <p class="studio__info" id="studioInfo">Hover hotspots to discover studio features</p>
+  </div>
+</section>
